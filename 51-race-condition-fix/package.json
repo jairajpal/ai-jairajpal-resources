@@ -1,0 +1,7 @@
+{
+  "name": "race-condition-fix",
+  "private": true,
+  "type": "module",
+  "scripts": {"demo": "node demo.mjs"},
+  "dependencies": {"mongodb": "^6.0.0"}
+}

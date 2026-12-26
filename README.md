@@ -1,0 +1,14 @@
+# AI simple Hindi mein: resources
+
+Free code, prompts aur checklists, [@ai.jairajpal](https://www.instagram.com/ai.jairajpal/) ke videos ke saath.
+
+| Video | Topic | Folder | Kiske liye |
+|---|---|---|---|
+| 49 | AI engineer banne ke liye kya seekhein + pehla eval | [49-ai-engineer-evals](49-ai-engineer-evals) | Sabke liye checklist, developers ke liye code |
+| 50 | AI ka lamba answer = zyada cost | [50-llm-output-cost](50-llm-output-cost) | Sabke liye prompts, developers ke liye calculator |
+| 51 | 1 item, 2 customers: race condition ka fix | [51-race-condition-fix](51-race-condition-fix) | Developers |
+| 52 | Resume PDF mein chhupa text pakdo | [52-resume-hidden-text-detector](52-resume-hidden-text-detector) | HR, developers |
+
+Code learning ke liye hai. Real project mein use karne se pehle khud test karo.
+
+License: [MIT](LICENSE)

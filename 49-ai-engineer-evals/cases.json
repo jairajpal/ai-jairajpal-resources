@@ -1,0 +1,6 @@
+[
+  {"ask": "India ki capital kya hai? Sirf naam likho.", "mustInclude": ["delhi"]},
+  {"ask": "12 + 30 kitna hota hai? Sirf number likho.", "mustInclude": ["42"]},
+  {"ask": "Ek hafte mein kitne din hote hain? Sirf number likho.", "mustInclude": ["7"]},
+  {"ask": "Refund kitne din mein aata hai? Policy: refund 5 din mein aata hai. Sirf number likho.", "mustInclude": ["5"], "mustNotInclude": ["15"]}
+]
