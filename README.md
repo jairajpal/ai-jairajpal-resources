@@ -9,6 +9,7 @@ Free code, prompts aur checklists, [@ai.jairajpal](https://www.instagram.com/ai.
 | 51 | 1 item, 2 customers: race condition ka fix | [51-race-condition-fix](51-race-condition-fix) | Developers |
 | 52 | Resume PDF mein chhupa text pakdo | [52-resume-hidden-text-detector](52-resume-hidden-text-detector) | HR, developers |
 | 53 | Resume mein degree se pehle proof dikhao | [53-resume-proof-checklist](53-resume-proof-checklist) | Freshers, job seekers |
+| 54 | Years nahi, skills: architecture, AI tools, production, impact | [54-engineer-skills-checklist](54-engineer-skills-checklist) | Freshers, software engineers |
 
 Code learning ke liye hai. Real project mein use karne se pehle khud test karo.
 
