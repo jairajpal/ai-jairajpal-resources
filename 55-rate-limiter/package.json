@@ -1,0 +1,7 @@
+{
+  "name": "rate-limiter",
+  "private": true,
+  "type": "module",
+  "scripts": {"demo": "node demo.mjs"},
+  "dependencies": {"redis": "^5.0.0"}
+}
