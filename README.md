@@ -12,6 +12,7 @@ Free code, prompts aur checklists, [@ai.jairajpal](https://www.instagram.com/ai.
 | 54 | Years nahi, skills: architecture, AI tools, production, impact | [54-engineer-skills-checklist](54-engineer-skills-checklist) | Freshers, software engineers |
 | 55 | API rate limiter: token bucket, 429 aur Redis | [55-rate-limiter](55-rate-limiter) | Backend developers, interview prep |
 | 56 | Database index: slow search ko fast karo | [56-database-index](56-database-index) | Backend developers, interview prep |
+| 57 | Payment service down: incident checklist + double charge ka fix | [57-payment-incident](57-payment-incident) | Software engineers, interview prep |
 
 Code learning ke liye hai. Real project mein use karne se pehle khud test karo.
 
