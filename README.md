@@ -11,6 +11,7 @@ Free code, prompts aur checklists, [@ai.jairajpal](https://www.instagram.com/ai.
 | 53 | Resume mein degree se pehle proof dikhao | [53-resume-proof-checklist](53-resume-proof-checklist) | Freshers, job seekers |
 | 54 | Years nahi, skills: architecture, AI tools, production, impact | [54-engineer-skills-checklist](54-engineer-skills-checklist) | Freshers, software engineers |
 | 55 | API rate limiter: token bucket, 429 aur Redis | [55-rate-limiter](55-rate-limiter) | Backend developers, interview prep |
+| 56 | Database index: slow search ko fast karo | [56-database-index](56-database-index) | Backend developers, interview prep |
 
 Code learning ke liye hai. Real project mein use karne se pehle khud test karo.
 
